@@ -1,0 +1,866 @@
+[
+  {
+    "profile": "tiny",
+    "strategy": "restic",
+    "rep": 1,
+    "load": 1.34326171875,
+    "startup_s": 3.779229164123535,
+    "checkpoints": [
+      {
+        "id": 1,
+        "kind": null,
+        "duration_s": 2.998,
+        "wait_s": 3.0110352216288447,
+        "sandbox_bytes": 1273,
+        "host_bytes": 9429
+      },
+      {
+        "id": 2,
+        "kind": null,
+        "duration_s": 3.41,
+        "wait_s": 3.421837323345244,
+        "sandbox_bytes": 978,
+        "host_bytes": 11149
+      },
+      {
+        "id": 3,
+        "kind": null,
+        "duration_s": 3.424,
+        "wait_s": 3.4366970602422953,
+        "sandbox_bytes": 913,
+        "host_bytes": 12068
+      },
+      {
+        "id": 4,
+        "kind": null,
+        "duration_s": 3.54,
+        "wait_s": 3.553984564729035,
+        "sandbox_bytes": 963,
+        "host_bytes": 12986
+      },
+      {
+        "id": 5,
+        "kind": null,
+        "duration_s": 3.46,
+        "wait_s": 3.4760080939158797,
+        "sandbox_bytes": 1062,
+        "host_bytes": 13844
+      },
+      {
+        "id": 6,
+        "kind": "final",
+        "duration_s": 3.446,
+        "wait_s": null,
+        "sandbox_bytes": 0,
+        "host_bytes": 14564
+      }
+    ],
+    "folder_bytes": 155980,
+    "branches": [
+      {
+        "from": 2,
+        "wall_s": 10.146869659423828,
+        "ready_s": 4.422648906707764,
+        "folder_bytes": 147012
+      },
+      {
+        "from": 4,
+        "wall_s": 11.0667245388031,
+        "ready_s": 4.618055820465088,
+        "folder_bytes": 166723
+      }
+    ]
+  },
+  {
+    "profile": "tiny",
+    "strategy": "archive",
+    "rep": 1,
+    "load": 1.56396484375,
+    "startup_s": 2.9527599811553955,
+    "checkpoints": [
+      {
+        "id": 1,
+        "kind": null,
+        "duration_s": 0.826,
+        "wait_s": 0.8475883202627301,
+        "sandbox_bytes": 209,
+        "host_bytes": 8569
+      },
+      {
+        "id": 2,
+        "kind": null,
+        "duration_s": 0.824,
+        "wait_s": 0.8452036119997501,
+        "sandbox_bytes": 238,
+        "host_bytes": 9496
+      },
+      {
+        "id": 3,
+        "kind": null,
+        "duration_s": 0.814,
+        "wait_s": 0.8365111518651247,
+        "sandbox_bytes": 259,
+        "host_bytes": 10219
+      },
+      {
+        "id": 4,
+        "kind": null,
+        "duration_s": 0.817,
+        "wait_s": 0.8395483018830419,
+        "sandbox_bytes": 339,
+        "host_bytes": 10860
+      },
+      {
+        "id": 5,
+        "kind": null,
+        "duration_s": 0.812,
+        "wait_s": 0.8328648256137967,
+        "sandbox_bytes": 441,
+        "host_bytes": 11513
+      },
+      {
+        "id": 6,
+        "kind": "final",
+        "duration_s": 0.784,
+        "wait_s": null,
+        "sandbox_bytes": 441,
+        "host_bytes": 12006
+      }
+    ],
+    "folder_bytes": 112772,
+    "branches": [
+      {
+        "from": 2,
+        "wall_s": 7.049206733703613,
+        "ready_s": 3.6969285011291504,
+        "folder_bytes": 112870
+      },
+      {
+        "from": 4,
+        "wall_s": 7.588004112243652,
+        "ready_s": 4.033766508102417,
+        "folder_bytes": 126402
+      }
+    ]
+  },
+  {
+    "profile": "source",
+    "strategy": "restic",
+    "rep": 1,
+    "load": 1.61083984375,
+    "startup_s": 3.5601420402526855,
+    "checkpoints": [
+      {
+        "id": 1,
+        "kind": null,
+        "duration_s": 3.783,
+        "wait_s": 3.798360373824835,
+        "sandbox_bytes": 9118918,
+        "host_bytes": 9454
+      },
+      {
+        "id": 2,
+        "kind": null,
+        "duration_s": 3.598,
+        "wait_s": 3.6233609691262245,
+        "sandbox_bytes": 28721,
+        "host_bytes": 11938
+      },
+      {
+        "id": 3,
+        "kind": null,
+        "duration_s": 3.596,
+        "wait_s": 3.6166876358911395,
+        "sandbox_bytes": 29191,
+        "host_bytes": 12985
+      },
+      {
+        "id": 4,
+        "kind": null,
+        "duration_s": 3.644,
+        "wait_s": 3.665262011811137,
+        "sandbox_bytes": 240901,
+        "host_bytes": 13879
+      },
+      {
+        "id": 5,
+        "kind": null,
+        "duration_s": 4.043,
+        "wait_s": 4.057093657553196,
+        "sandbox_bytes": 4292321,
+        "host_bytes": 15276
+      },
+      {
+        "id": 6,
+        "kind": "final",
+        "duration_s": 3.527,
+        "wait_s": null,
+        "sandbox_bytes": 0,
+        "host_bytes": 16154
+      }
+    ],
+    "folder_bytes": 14012171,
+    "branches": [
+      {
+        "from": 2,
+        "wall_s": 11.090357303619385,
+        "ready_s": 4.518756866455078,
+        "folder_bytes": 14096950
+      },
+      {
+        "from": 4,
+        "wall_s": 10.512915134429932,
+        "ready_s": 4.644792556762695,
+        "folder_bytes": 14122934
+      }
+    ]
+  },
+  {
+    "profile": "source",
+    "strategy": "archive",
+    "rep": 1,
+    "load": 2.29736328125,
+    "startup_s": 2.941193103790283,
+    "checkpoints": [
+      {
+        "id": 1,
+        "kind": null,
+        "duration_s": 1.395,
+        "wait_s": 1.4067261619493365,
+        "sandbox_bytes": 8602650,
+        "host_bytes": 8573
+      },
+      {
+        "id": 2,
+        "kind": null,
+        "duration_s": 1.367,
+        "wait_s": 1.3787890430539846,
+        "sandbox_bytes": 8602957,
+        "host_bytes": 9622
+      },
+      {
+        "id": 3,
+        "kind": null,
+        "duration_s": 1.37,
+        "wait_s": 1.38190249633044,
+        "sandbox_bytes": 8603001,
+        "host_bytes": 10432
+      },
+      {
+        "id": 4,
+        "kind": null,
+        "duration_s": 1.425,
+        "wait_s": 1.4370390847325325,
+        "sandbox_bytes": 8603731,
+        "host_bytes": 11191
+      },
+      {
+        "id": 5,
+        "kind": null,
+        "duration_s": 1.385,
+        "wait_s": 1.3979649161919951,
+        "sandbox_bytes": 8605453,
+        "host_bytes": 11944
+      },
+      {
+        "id": 6,
+        "kind": "final",
+        "duration_s": 1.363,
+        "wait_s": null,
+        "sandbox_bytes": 8605453,
+        "host_bytes": 12539
+      }
+    ],
+    "folder_bytes": 51741099,
+    "branches": [
+      {
+        "from": 2,
+        "wall_s": 7.5375847816467285,
+        "ready_s": 3.561613082885742,
+        "folder_bytes": 25924205
+      },
+      {
+        "from": 4,
+        "wall_s": 8.059394598007202,
+        "ready_s": 3.6932754516601562,
+        "folder_bytes": 43146858
+      }
+    ]
+  },
+  {
+    "profile": "bigfile",
+    "strategy": "restic",
+    "rep": 1,
+    "load": 2.71630859375,
+    "startup_s": 3.8213274478912354,
+    "checkpoints": [
+      {
+        "id": 1,
+        "kind": null,
+        "duration_s": 11.011,
+        "wait_s": 11.024781923741102,
+        "sandbox_bytes": 268462731,
+        "host_bytes": 9453
+      },
+      {
+        "id": 2,
+        "kind": null,
+        "duration_s": 3.727,
+        "wait_s": 3.7404279615730047,
+        "sandbox_bytes": 1055210,
+        "host_bytes": 14978
+      },
+      {
+        "id": 3,
+        "kind": null,
+        "duration_s": 3.517,
+        "wait_s": 3.5304216891527176,
+        "sandbox_bytes": 2104043,
+        "host_bytes": 15938
+      },
+      {
+        "id": 4,
+        "kind": null,
+        "duration_s": 4.291,
+        "wait_s": 4.3046299163252115,
+        "sandbox_bytes": 15197007,
+        "host_bytes": 16812
+      },
+      {
+        "id": 5,
+        "kind": null,
+        "duration_s": 12.104,
+        "wait_s": 12.121189962141216,
+        "sandbox_bytes": 268464088,
+        "host_bytes": 17812
+      },
+      {
+        "id": 6,
+        "kind": "final",
+        "duration_s": 3.574,
+        "wait_s": null,
+        "sandbox_bytes": 0,
+        "host_bytes": 22213
+      }
+    ],
+    "folder_bytes": 555544010,
+    "branches": [
+      {
+        "from": 2,
+        "wall_s": 24.807670831680298,
+        "ready_s": 11.820819854736328,
+        "folder_bytes": 555547110
+      },
+      {
+        "from": 4,
+        "wall_s": 24.579942226409912,
+        "ready_s": 11.4688138961792,
+        "folder_bytes": 555566932
+      }
+    ]
+  },
+  {
+    "profile": "bigfile",
+    "strategy": "archive",
+    "rep": 1,
+    "load": 2.84375,
+    "startup_s": 2.8899829387664795,
+    "checkpoints": [
+      {
+        "id": 1,
+        "kind": null,
+        "duration_s": 14.976,
+        "wait_s": 15.002384481020272,
+        "sandbox_bytes": 268478635,
+        "host_bytes": 8582
+      },
+      {
+        "id": 2,
+        "kind": null,
+        "duration_s": 16.965,
+        "wait_s": 16.985914825461805,
+        "sandbox_bytes": 269527521,
+        "host_bytes": 12600
+      },
+      {
+        "id": 3,
+        "kind": null,
+        "duration_s": 16.892,
+        "wait_s": 16.913136944174767,
+        "sandbox_bytes": 270576242,
+        "host_bytes": 16238
+      },
+      {
+        "id": 4,
+        "kind": null,
+        "duration_s": 16.947,
+        "wait_s": 16.98993119969964,
+        "sandbox_bytes": 270576085,
+        "host_bytes": 19772
+      },
+      {
+        "id": 5,
+        "kind": null,
+        "duration_s": 19.859,
+        "wait_s": 19.878070921637118,
+        "sandbox_bytes": 270576285,
+        "host_bytes": 23209
+      },
+      {
+        "id": 6,
+        "kind": "final",
+        "duration_s": 16.264,
+        "wait_s": null,
+        "sandbox_bytes": 270576285,
+        "host_bytes": 26491
+      }
+    ],
+    "folder_bytes": 1620633929,
+    "branches": [
+      {
+        "from": 2,
+        "wall_s": 68.05554962158203,
+        "ready_s": 6.766133069992065,
+        "folder_bytes": 807745528
+      },
+      {
+        "from": 4,
+        "wall_s": 80.51152658462524,
+        "ready_s": 8.251673221588135,
+        "folder_bytes": 1350032313
+      }
+    ]
+  },
+  {
+    "profile": "tiny",
+    "strategy": "restic",
+    "rep": 2,
+    "load": 3.9501953125,
+    "startup_s": 3.5626587867736816,
+    "checkpoints": [
+      {
+        "id": 1,
+        "kind": null,
+        "duration_s": 2.794,
+        "wait_s": 2.808638554997742,
+        "sandbox_bytes": 1271,
+        "host_bytes": 9427
+      },
+      {
+        "id": 2,
+        "kind": null,
+        "duration_s": 3.401,
+        "wait_s": 3.412676367908716,
+        "sandbox_bytes": 975,
+        "host_bytes": 11150
+      },
+      {
+        "id": 3,
+        "kind": null,
+        "duration_s": 3.43,
+        "wait_s": 3.4423247138038278,
+        "sandbox_bytes": 911,
+        "host_bytes": 12145
+      },
+      {
+        "id": 4,
+        "kind": null,
+        "duration_s": 3.308,
+        "wait_s": 3.3204087130725384,
+        "sandbox_bytes": 969,
+        "host_bytes": 12984
+      },
+      {
+        "id": 5,
+        "kind": null,
+        "duration_s": 3.388,
+        "wait_s": 3.4077243944630027,
+        "sandbox_bytes": 1061,
+        "host_bytes": 13825
+      },
+      {
+        "id": 6,
+        "kind": "final",
+        "duration_s": 3.225,
+        "wait_s": null,
+        "sandbox_bytes": 0,
+        "host_bytes": 14452
+      }
+    ],
+    "folder_bytes": 155942,
+    "branches": [
+      {
+        "from": 2,
+        "wall_s": 10.090122699737549,
+        "ready_s": 4.198833703994751,
+        "folder_bytes": 146957
+      },
+      {
+        "from": 4,
+        "wall_s": 10.848566055297852,
+        "ready_s": 4.3666253089904785,
+        "folder_bytes": 166574
+      }
+    ]
+  },
+  {
+    "profile": "tiny",
+    "strategy": "archive",
+    "rep": 2,
+    "load": 3.87841796875,
+    "startup_s": 3.3617653846740723,
+    "checkpoints": [
+      {
+        "id": 1,
+        "kind": null,
+        "duration_s": 0.896,
+        "wait_s": 0.9181903759017587,
+        "sandbox_bytes": 210,
+        "host_bytes": 8575
+      },
+      {
+        "id": 2,
+        "kind": null,
+        "duration_s": 0.915,
+        "wait_s": 0.9370039366185665,
+        "sandbox_bytes": 241,
+        "host_bytes": 9497
+      },
+      {
+        "id": 3,
+        "kind": null,
+        "duration_s": 0.823,
+        "wait_s": 0.8442864492535591,
+        "sandbox_bytes": 258,
+        "host_bytes": 10213
+      },
+      {
+        "id": 4,
+        "kind": null,
+        "duration_s": 0.819,
+        "wait_s": 0.8415340390056372,
+        "sandbox_bytes": 338,
+        "host_bytes": 10877
+      },
+      {
+        "id": 5,
+        "kind": null,
+        "duration_s": 0.823,
+        "wait_s": 0.8464641598984599,
+        "sandbox_bytes": 440,
+        "host_bytes": 11522
+      },
+      {
+        "id": 6,
+        "kind": "final",
+        "duration_s": 0.834,
+        "wait_s": null,
+        "sandbox_bytes": 440,
+        "host_bytes": 12026
+      }
+    ],
+    "folder_bytes": 112828,
+    "branches": [
+      {
+        "from": 2,
+        "wall_s": 7.089536190032959,
+        "ready_s": 3.6921231746673584,
+        "folder_bytes": 112913
+      },
+      {
+        "from": 4,
+        "wall_s": 7.813776969909668,
+        "ready_s": 4.364151239395142,
+        "folder_bytes": 126433
+      }
+    ]
+  },
+  {
+    "profile": "source",
+    "strategy": "restic",
+    "rep": 2,
+    "load": 4.19189453125,
+    "startup_s": 3.954420566558838,
+    "checkpoints": [
+      {
+        "id": 1,
+        "kind": null,
+        "duration_s": 4.3,
+        "wait_s": 4.329540368169546,
+        "sandbox_bytes": 9116589,
+        "host_bytes": 9443
+      },
+      {
+        "id": 2,
+        "kind": null,
+        "duration_s": 4.267,
+        "wait_s": 4.29241038672626,
+        "sandbox_bytes": 28742,
+        "host_bytes": 11958
+      },
+      {
+        "id": 3,
+        "kind": null,
+        "duration_s": 3.873,
+        "wait_s": 3.897993078455329,
+        "sandbox_bytes": 29234,
+        "host_bytes": 13020
+      },
+      {
+        "id": 4,
+        "kind": null,
+        "duration_s": 4.199,
+        "wait_s": 4.212532906793058,
+        "sandbox_bytes": 240940,
+        "host_bytes": 13920
+      },
+      {
+        "id": 5,
+        "kind": null,
+        "duration_s": 6.67,
+        "wait_s": 6.703355787321925,
+        "sandbox_bytes": 4292475,
+        "host_bytes": 15334
+      },
+      {
+        "id": 6,
+        "kind": "final",
+        "duration_s": 6.052,
+        "wait_s": null,
+        "sandbox_bytes": 0,
+        "host_bytes": 16217
+      }
+    ],
+    "folder_bytes": 14010143,
+    "branches": [
+      {
+        "from": 2,
+        "wall_s": 10.651914119720459,
+        "ready_s": 4.4774675369262695,
+        "folder_bytes": 14094938
+      },
+      {
+        "from": 4,
+        "wall_s": 10.546710014343262,
+        "ready_s": 4.742007732391357,
+        "folder_bytes": 14120868
+      }
+    ]
+  },
+  {
+    "profile": "source",
+    "strategy": "archive",
+    "rep": 2,
+    "load": 3.6513671875,
+    "startup_s": 2.923297166824341,
+    "checkpoints": [
+      {
+        "id": 1,
+        "kind": null,
+        "duration_s": 1.452,
+        "wait_s": 1.4643948767334223,
+        "sandbox_bytes": 8602634,
+        "host_bytes": 8573
+      },
+      {
+        "id": 2,
+        "kind": null,
+        "duration_s": 1.474,
+        "wait_s": 1.4905006298795342,
+        "sandbox_bytes": 8602979,
+        "host_bytes": 9607
+      },
+      {
+        "id": 3,
+        "kind": null,
+        "duration_s": 1.501,
+        "wait_s": 1.5139970108866692,
+        "sandbox_bytes": 8603023,
+        "host_bytes": 10414
+      },
+      {
+        "id": 4,
+        "kind": null,
+        "duration_s": 1.419,
+        "wait_s": 1.4319900022819638,
+        "sandbox_bytes": 8603724,
+        "host_bytes": 11158
+      },
+      {
+        "id": 5,
+        "kind": null,
+        "duration_s": 1.393,
+        "wait_s": 1.4054066594690084,
+        "sandbox_bytes": 8606226,
+        "host_bytes": 11933
+      },
+      {
+        "id": 6,
+        "kind": "final",
+        "duration_s": 1.381,
+        "wait_s": null,
+        "sandbox_bytes": 8606226,
+        "host_bytes": 12534
+      }
+    ],
+    "folder_bytes": 51742594,
+    "branches": [
+      {
+        "from": 2,
+        "wall_s": 7.687649726867676,
+        "ready_s": 3.5812160968780518,
+        "folder_bytes": 25924127
+      },
+      {
+        "from": 4,
+        "wall_s": 8.078412055969238,
+        "ready_s": 3.7303192615509033,
+        "folder_bytes": 43146762
+      }
+    ]
+  },
+  {
+    "profile": "bigfile",
+    "strategy": "restic",
+    "rep": 2,
+    "load": 4.1953125,
+    "startup_s": 3.7624335289001465,
+    "checkpoints": [
+      {
+        "id": 1,
+        "kind": null,
+        "duration_s": 11.079,
+        "wait_s": 11.0918520539999,
+        "sandbox_bytes": 268463818,
+        "host_bytes": 9433
+      },
+      {
+        "id": 2,
+        "kind": null,
+        "duration_s": 3.566,
+        "wait_s": 3.579729462042451,
+        "sandbox_bytes": 1055509,
+        "host_bytes": 14876
+      },
+      {
+        "id": 3,
+        "kind": null,
+        "duration_s": 3.776,
+        "wait_s": 3.789047423750162,
+        "sandbox_bytes": 2104344,
+        "host_bytes": 15826
+      },
+      {
+        "id": 4,
+        "kind": null,
+        "duration_s": 4.405,
+        "wait_s": 4.417239266447723,
+        "sandbox_bytes": 16385600,
+        "host_bytes": 16699
+      },
+      {
+        "id": 5,
+        "kind": null,
+        "duration_s": 11.748,
+        "wait_s": 11.762332397513092,
+        "sandbox_bytes": 268464081,
+        "host_bytes": 17701
+      },
+      {
+        "id": 6,
+        "kind": "final",
+        "duration_s": 3.523,
+        "wait_s": null,
+        "sandbox_bytes": 0,
+        "host_bytes": 22001
+      }
+    ],
+    "folder_bytes": 556733566,
+    "branches": [
+      {
+        "from": 2,
+        "wall_s": 28.56509566307068,
+        "ready_s": 12.446544647216797,
+        "folder_bytes": 556737095
+      },
+      {
+        "from": 4,
+        "wall_s": 28.06620216369629,
+        "ready_s": 12.425363540649414,
+        "folder_bytes": 556756797
+      }
+    ]
+  },
+  {
+    "profile": "bigfile",
+    "strategy": "archive",
+    "rep": 2,
+    "load": 4.37744140625,
+    "startup_s": 3.8892788887023926,
+    "checkpoints": [
+      {
+        "id": 1,
+        "kind": null,
+        "duration_s": 14.534,
+        "wait_s": 14.557391003705561,
+        "sandbox_bytes": 268478484,
+        "host_bytes": 8569
+      },
+      {
+        "id": 2,
+        "kind": null,
+        "duration_s": 15.396,
+        "wait_s": 15.413954298943281,
+        "sandbox_bytes": 269527379,
+        "host_bytes": 12577
+      },
+      {
+        "id": 3,
+        "kind": null,
+        "duration_s": 15.908,
+        "wait_s": 15.97088014986366,
+        "sandbox_bytes": 270576100,
+        "host_bytes": 16213
+      },
+      {
+        "id": 4,
+        "kind": null,
+        "duration_s": 18.665,
+        "wait_s": 19.04192670341581,
+        "sandbox_bytes": 270576141,
+        "host_bytes": 19766
+      },
+      {
+        "id": 5,
+        "kind": null,
+        "duration_s": 16.711,
+        "wait_s": 16.750789310783148,
+        "sandbox_bytes": 270576297,
+        "host_bytes": 23298
+      },
+      {
+        "id": 6,
+        "kind": "final",
+        "duration_s": 19.613,
+        "wait_s": null,
+        "sandbox_bytes": 270576297,
+        "host_bytes": 26604
+      }
+    ],
+    "folder_bytes": 1620633692,
+    "branches": [
+      {
+        "from": 2,
+        "wall_s": 69.735360622406,
+        "ready_s": 6.79746675491333,
+        "folder_bytes": 807745284
+      },
+      {
+        "from": 4,
+        "wall_s": 71.52375602722168,
+        "ready_s": 7.764708042144775,
+        "folder_bytes": 1350032113
+      }
+    ]
+  }
+]
